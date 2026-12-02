@@ -1,6 +1,6 @@
 {
   "name": "geom-normals",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Compute normals for a simplicial complex geometry based on faces/cells information.",
   "keywords": [
     "geom",
@@ -14,7 +14,10 @@
   ],
   "homepage": "https://github.com/vorg/geom-normals",
   "bugs": "https://github.com/vorg/geom-normals/issues",
-  "repository": "vorg/geom-normals",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vorg/geom-normals.git"
+  },
   "license": "MIT",
   "author": "Marcin Ignac <marcin.ignac@gmail.com> (https://github.com/vorg)",
   "contributors": [
@@ -38,9 +41,9 @@
     "pex-math": "^4.4.0"
   },
   "devDependencies": {
-    "pex-gui": "^3.0.0",
     "es-module-shims": "^2.8.4",
     "pex-context": "^4.1.0",
+    "pex-gui": "^3.0.0",
     "pex-random": "^3.0.0",
     "primitive-geometry": "^3.3.0",
     "primitive-plane": "^2.0.1"
